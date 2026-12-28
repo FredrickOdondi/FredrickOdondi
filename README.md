@@ -1,7 +1,7 @@
 # Fredrick Odondi
 
 **AI & software engineer** building production systems for recruiting, architecture, agents, and automation.  
-Based in Nairobi · working on [RecruitScout](https://github.com/FredrickOdondi/RecruitScout-Master) and [AchLabs](#achlabs).
+Based in Nairobi · working on [RecruitScout](https://github.com/FredrickOdondi/RecruitScout-Master), [AchLabs](#achlabs) and [Rudi](#rudi).
 
 [LinkedIn](https://www.linkedin.com/in/fredrick-odondi-15b4452/) · [Email](mailto:fredrickodondi95@gmail.com) · [GitHub](https://github.com/FredrickOdondi)
 
@@ -29,6 +29,23 @@ Architects lose money in the gap between a conversation and the record of it. A 
 `TypeScript` · `React 19` · `Three.js` · `Node 24` · `SQLite` · `WebSockets` · `C++`
 
 In active development. The source is private, and the screenshots use sample data.
+
+---
+
+## Rudi
+
+[![Rudi: "A child is missing. Start here."](https://raw.githubusercontent.com/FredrickOdondi/rudi/main/docs/screenshots/home.png)](https://github.com/FredrickOdondi/rudi)
+
+**[Rudi](https://github.com/FredrickOdondi/rudi)** is a response platform for missing children in Kenya. The name is Swahili for "come back".
+
+When a child disappears, a panicking parent has to run the first hours of the search alone. Rudi asks up to five questions, fills in the report, estimates what most likely happened, plans the search, makes the poster and opens a case that a team can follow.
+
+- **Evidence first.** I built a pipeline that turned 5,810 Kenyan news articles into 770 unique cases across all 47 counties.
+- **The AI talks; the statistics decide.** Every number comes from an interpretable model (naive Bayes, survival analysis, space-time cluster detection, search theory), never from the language model.
+- **The agent proposes; the parent approves.** No change reaches the form without a tap, and no agency is contacted until a person has reviewed the case.
+- **Privacy is part of the design.** No accounts for families, tracking links stored only as hashes, case data the browser can't read, and a dataset of real children that stays out of the public repo.
+
+It's a working prototype. Next come partners who can validate it: police, child-protection teams and search-and-rescue. If that's you, [write to me](mailto:fredrickodondi95@gmail.com).
 
 ---
 
@@ -65,6 +82,7 @@ In active development. The source is private, and the screenshots use sample dat
 ## Currently
 
 - Shipping RecruitScout (matching workforce to open roles)
+- Taking [Rudi](#rudi) from prototype to pilot, and looking for child-protection partners in Kenya
 - Building AchLabs (practice management and live 3D client approvals for architects)
 - Hardening GitPath / Shiftly Terminal (Electron + Flutter attendance)
 - Building agent workflows and scrapers that hold up in production
