@@ -101,25 +101,44 @@ Beginners rarely get stuck on syntax. They get stuck because they can't see what
 
 ## Featured work
 
-### AI agents & automation
-| Project | What it is |
-|--------|------------|
-| [**martin-system**](https://github.com/FredrickOdondi/martin-system) | LangGraph multi-agent system coordinating six technical working groups for the ECOWAS Summit 2026 ([live](https://martin-system.vercel.app)) |
-| [**RecruitScout-Master**](https://github.com/FredrickOdondi/RecruitScout-Master) | Autonomous Chrome extension + command center for high-volume job extraction: schema.org parser, heuristic DOM engine, Supabase scraping swarm |
-| [**ucymachines**](https://github.com/FredrickOdondi/ucymachines) | AI lead-gen pipeline: finds EMS manufacturers and their decision-makers on LinkedIn ([live](https://ucymachines.vercel.app)) |
-| [**AI-Brain**](https://github.com/FredrickOdondi/AI-Brain) | n8n + LLM real-estate email negotiator that picks deal structures and drafts replies ([live](https://ai-brain-two.vercel.app)) |
+### Agentic systems
+
+**[Alpine](https://github.com/FredrickOdondi/alpine)**, a software factory run by agents. A bug report goes in, and a tested pull request comes out.
+
+[![Alpine's pipeline board: tickets moving from triage to merge, with three waiting for a person](https://raw.githubusercontent.com/FredrickOdondi/alpine/main/apps/web/screenshots/after/02-board-dark.png)](https://github.com/FredrickOdondi/alpine)
+
+| | |
+| --- | --- |
+| ![A ticket with its evidence, budget and agent runs](https://raw.githubusercontent.com/FredrickOdondi/alpine/main/apps/web/screenshots/after/03-ticket-pr-open-dark.png) Every ticket shows its evidence, turns and cost | ![The pull request inbox, sorted by risk](https://raw.githubusercontent.com/FredrickOdondi/alpine/main/apps/web/screenshots/after/05-pr-inbox-dark.png) Pull requests are sorted by how much they could break |
+
+- **Checks first, opinions second.** Lint, types and tests run on every change, and failures go back to the agent.
+- **No agent marks its own work.** The reviewer must be a different model from the one that wrote the code.
+- **Agents run on a leash.** Turns, tokens and cost are capped, code runs in a sandbox with no network, and a stuck ticket goes to a person.
+- **Risk decides who merges.** A page tweak and a database migration don't follow the same path.
+
+`Go` · `Temporal` · `Postgres` · `React` · `Docker` · `OpenAI API`. An early build that runs end to end locally. The screenshots use sample data.
+
+| More agents | What they do |
+| --- | --- |
+| [**Nimbus**](https://github.com/FredrickOdondi/agent-nexus) | A personal agent that lives on your computer, with the same chat on your phone over Wi-Fi. It can use files, the terminal, a browser and the screen, with subagents, skills, memory and permission rules. `TypeScript` · `Electron` · `SQLite` |
+| [**martin-system**](https://github.com/FredrickOdondi/martin-system) | A supervisor and six specialist agents for the working groups of the ECOWAS Summit 2026. They schedule meetings, draft documents and track deals, and a person approves each email before it goes out. `LangGraph` · `FastAPI` · `Pinecone` |
+| [**ucymachines**](https://github.com/FredrickOdondi/ucymachines) | A chain of agents that finds electronics manufacturers, checks they fit, finds the decision-makers and drafts the outreach. `LangGraph` · `FastAPI` · `React` |
+| [**AI-Brain**](https://github.com/FredrickOdondi/AI-Brain) | Reads a property seller's email, works out their situation, picks a deal structure and drafts the reply. Deals outside the buyer's limits wait for a person. `n8n` · `OpenAI API` |
 
 ### Systems & infrastructure
+
 | Project | What it is |
-|--------|------------|
-| [**EdgeOps**](https://github.com/FredrickOdondi/EdgeOps) | Edge-to-cloud AI orchestration in Go: control plane, MQTT edge agents, model registry, CLI ([live](https://edge-ops.vercel.app)) |
-| [**sovradb**](https://github.com/FredrickOdondi/sovradb) | Composable sovereign data platform: distributed Postgres, data residency, local-first sync, multi-tenant isolation |
+| --- | --- |
+| [**RecruitScout-Master**](https://github.com/FredrickOdondi/RecruitScout-Master) | A swarm of browser workers that turns job boards into clean data. They share one queue, skip jobs another worker already has, and can read sites they've never seen. `TypeScript` · `Chrome extension` · `Supabase` |
+| [**EdgeOps**](https://github.com/FredrickOdondi/EdgeOps) | Ships AI models to devices in the field and keeps them healthy: a model registry, deployments, drift detection and rollback. `Go` · `MQTT` · `Prometheus` |
+| [**sovradb**](https://github.com/FredrickOdondi/sovradb) | A data platform for companies whose data must stay in its own country. A gateway routes by region and masks personal details before they reach the database. In development. `Rust` · `Postgres` · `Next.js` |
 
 ### Apps
+
 | Project | What it is |
-|--------|------------|
-| [**eunify**](https://github.com/FredrickOdondi/eunify) | Android to Mac continuity bridge (SwiftUI + Flutter + Supabase Realtime) with a v1.0.0 release |
-| [**bloodline**](https://github.com/FredrickOdondi/bloodline) | Blood donation management app (Flutter + Firebase) |
+| --- | --- |
+| [**eunify**](https://github.com/FredrickOdondi/eunify) | Gives Android owners what iPhone owners get with a Mac: a shared clipboard, mirrored notifications, the phone as a webcam and fingerprint unlock. [Download v1.0.0](https://github.com/FredrickOdondi/eunify/releases/tag/v1.0.0). `SwiftUI` · `Flutter` · `WebRTC` |
+| [**bloodline**](https://github.com/FredrickOdondi/bloodline) | Lists blood donation drives you can search by hospital or place, and keeps track of donations. `Flutter` · `Firebase` |
 
 ---
 
