@@ -1,9 +1,34 @@
 # Fredrick Odondi
 
 **AI & software engineer** building production systems for recruiting, architecture, agents, and automation.  
-Based in Nairobi · working on [RecruitScout](https://github.com/FredrickOdondi/RecruitScout-Master), [AchLabs](#achlabs) and [Rudi](#rudi).
+Based in Nairobi · working on [RecruitScout](https://github.com/FredrickOdondi/RecruitScout-Master), [ScoutReach](#scoutreach), [AchLabs](#achlabs) and [Rudi](#rudi).
 
 [LinkedIn](https://www.linkedin.com/in/fredrick-odondi-15b4452/) · [Email](mailto:fredrickodondi95@gmail.com) · [GitHub](https://github.com/FredrickOdondi)
+
+---
+
+## ScoutReach
+
+**RecruitScout's outreach platform for email and LinkedIn: it runs the campaigns, reads every reply and drafts the answer.**
+
+![A lead's reply in the ScoutReach inbox, with the AI assistant's summary and a drafted answer](scoutreach/inbox.png)
+
+Outreach tools are good at sending. The work starts when people write back: someone is interested, someone is away, someone has left and names a colleague. ScoutReach sends through each client's own mailboxes, stops the moment a person replies, sums up what they want and has an answer ready. A person always clicks send. We built it in-house to replace an off-the-shelf tool, and client campaigns run on it in production.
+
+| | |
+| --- | --- |
+| ![A campaign's sequence of emails and waits](scoutreach/sequence.png) Build a sequence and see how it performs | ![Sending volume, reply rate and open rate over a month](scoutreach/analytics.png) Live analytics, shareable by link |
+
+**The engineering calls behind it**
+
+- **Boring infrastructure on purpose.** Postgres is the database, the job queue and the live-update channel, so there's no Redis or message broker to run.
+- **A gap is better than a duplicate.** If a send is interrupted, it's flagged, never sent again on a guess.
+- **The AI proposes; people decide.** The assistant uses the same API and permissions as the person asking, and needs approval before it sends, launches or deletes anything.
+- **A backup counts once it restores.** Every nightly backup is encrypted and read back, and I've tested a full restore.
+
+`TypeScript` · `React 19` · `Node 22` · `Hono` · `Postgres` · `Docker` · `OpenAI API`
+
+In production. The source is private, and the screenshots use sample data.
 
 ---
 
@@ -75,13 +100,14 @@ It's a working prototype. Next come partners who can validate it: police, child-
 
 ## Stack I use most
 
-`TypeScript` · `Python` · `Go` · `React` · `Supabase` · `Firebase` · `LangChain` / `LangGraph` · `Docker` · `n8n`
+`TypeScript` · `Python` · `Go` · `React` · `Postgres` · `Supabase` · `Firebase` · `LangChain` / `LangGraph` · `Docker` · `n8n`
 
 ---
 
 ## Currently
 
 - Shipping RecruitScout (matching workforce to open roles)
+- Running and extending [ScoutReach](#scoutreach), RecruitScout's outreach platform
 - Taking [Rudi](#rudi) from prototype to pilot, and looking for child-protection partners in Kenya
 - Building AchLabs (practice management and live 3D client approvals for architects)
 - Hardening GitPath / Shiftly Terminal (Electron + Flutter attendance)
