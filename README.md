@@ -1,9 +1,34 @@
 # Fredrick Odondi
 
-**AI & software engineer** building production systems for recruiting, agents, and automation.  
-Based in Nairobi · working on [RecruitScout](https://github.com/FredrickOdondi/RecruitScout-Master).
+**AI & software engineer** building production systems for recruiting, architecture, agents, and automation.  
+Based in Nairobi · working on [RecruitScout](https://github.com/FredrickOdondi/RecruitScout-Master) and [AchLabs](#achlabs).
 
 [LinkedIn](https://www.linkedin.com/in/fredrick-odondi-15b4452/) · [Email](mailto:fredrickodondi95@gmail.com) · [GitHub](https://github.com/FredrickOdondi)
+
+---
+
+## AchLabs
+
+**Practice management for architects, joined to a live 3D room where the client walks the building and approves it.**
+
+![A house in live 3D in the AchLabs presentation room](achlabs/presentation-room.webp)
+
+Architects lose money in the gap between a conversation and the record of it. A client changes a finish in a meeting, the drawings go out of date, and the redrawing is never charged. In AchLabs a decision carries its cost, its delay, the drawings it affects and the fee for redrawing them. When the client approves, all of it moves together.
+
+| | |
+| --- | --- |
+| ![A cladding choice taking the job over budget](achlabs/finishes-budget.webp) Change a finish and see the budget move | ![The decision register](achlabs/decisions.webp) Who agreed what, when, and on which revision |
+
+**The engineering calls behind it**
+
+- **Rules written once.** Browser and server run the same code for permissions and changes, so the page is instant and the server still has the final say.
+- **The server never trusts the browser.** It sets names, dates and fees itself, and sends each person only what they may see.
+- **SQLite on purpose.** One process and one file suit a practice of a few dozen people, and leave no database to run.
+- **Baked light.** A ray tracer in C++ works out the lighting ahead of time, so an ordinary browser can show believable interiors.
+
+`TypeScript` · `React 19` · `Three.js` · `Node 24` · `SQLite` · `WebSockets` · `C++`
+
+In active development. The source is private, and the screenshots use sample data.
 
 ---
 
@@ -40,6 +65,7 @@ Based in Nairobi · working on [RecruitScout](https://github.com/FredrickOdondi/
 ## Currently
 
 - Shipping RecruitScout (matching workforce to open roles)
+- Building AchLabs (practice management and live 3D client approvals for architects)
 - Hardening GitPath / Shiftly Terminal (Electron + Flutter attendance)
 - Building agent workflows and scrapers that hold up in production
 
