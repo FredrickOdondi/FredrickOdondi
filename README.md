@@ -1,7 +1,7 @@
 # Fredrick Odondi
 
 **AI & software engineer** building production systems for recruiting, architecture, agents, and automation.  
-Based in Nairobi · working on [RecruitScout](https://github.com/FredrickOdondi/RecruitScout-Master), [ScoutReach](#scoutreach), [AchLabs](#achlabs) and [Rudi](#rudi).
+Based in Nairobi · working on [RecruitScout](https://github.com/FredrickOdondi/RecruitScout-Master), [ScoutReach](#scoutreach), [AchLabs](#achlabs), [Rudi](#rudi) and [Python DSA bench](#python-dsa-bench).
 
 [LinkedIn](https://www.linkedin.com/in/fredrick-odondi-15b4452/) · [Email](mailto:fredrickodondi95@gmail.com) · [GitHub](https://github.com/FredrickOdondi)
 
@@ -74,6 +74,31 @@ It's a working prototype. Next come partners who can validate it: police, child-
 
 ---
 
+## Python DSA bench
+
+**Learn Python, algorithms and data science by watching real programs run on small machines.**
+
+[![A binary search tree drawn as a machine, beside the code that builds it](https://raw.githubusercontent.com/FredrickOdondi/python-dsa-bench/main/docs/algorithm.webp)](https://dsa.72-60-215-34.sslip.io)
+
+Beginners rarely get stuck on syntax. They get stuck because they can't see what the program is doing. This app shows them, one line at a time: a list is a shelf, a loop is a tag that moves along it, a function is a machine with a tray. One path runs from the first `print` to scikit-learn, through 96 lessons and 176 practice tasks.
+
+| | |
+| --- | --- |
+| ![A groupby lesson: rows of a sales table sorted into coloured piles](https://raw.githubusercontent.com/FredrickOdondi/python-dsa-bench/main/docs/data.webp) See `groupby` deal rows into piles | ![A function drawn as a machine with a screen and a tray](https://raw.githubusercontent.com/FredrickOdondi/python-dsa-bench/main/docs/by-hand.webp) Find out why `print` isn't `return` |
+
+**The engineering calls behind it**
+
+- **A wrong lesson can't ship.** The build runs the content through real Python and stops if an answer, error message or explanation is off.
+- **Learner code never touches the server.** Python runs in the browser, and the machines are drawn from a trace of what really ran.
+- **No framework.** The app itself is about 280 KB compressed, and the server is one file with no dependencies.
+- **The AI tutor has context and a ceiling.** It sees the code, the current line and the failing tests, and its use is capped per visitor and per day.
+
+`JavaScript` · `SVG` · `Python` · `WebAssembly` · `Node` · `Docker` · `OpenAI API`
+
+**[Open the live app](https://dsa.72-60-215-34.sslip.io)** · **[Read the code](https://github.com/FredrickOdondi/python-dsa-bench)**
+
+---
+
 ## Featured work
 
 ### AI agents & automation
@@ -110,6 +135,7 @@ It's a working prototype. Next come partners who can validate it: police, child-
 - Running and extending [ScoutReach](#scoutreach), RecruitScout's outreach platform
 - Taking [Rudi](#rudi) from prototype to pilot, and looking for child-protection partners in Kenya
 - Building AchLabs (practice management and live 3D client approvals for architects)
+- Growing [Python DSA bench](#python-dsa-bench), a visual way into Python and data science
 - Hardening GitPath / Shiftly Terminal (Electron + Flutter attendance)
 - Building agent workflows and scrapers that hold up in production
 
